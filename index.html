@@ -28,11 +28,19 @@
   }
   @keyframes blink { 50% { opacity:0; } }
   @media (prefers-reduced-motion: reduce) { .cursor { animation:none; } }
+  .resume { margin:2.5rem 0 0; font-size:1rem; font-weight:300; line-height:1.6; }
+  .resume a { color:var(--mark); font-weight:400; text-underline-offset:.2em; }
+  .resume a:focus-visible { outline:2px solid var(--mark); outline-offset:3px; }
+  .resume { margin:2.5rem 0 0; font-size:1.35rem; font-weight:300; line-height:1.6; }
 </style>
 </head>
 <body>
 <main>
   <p id="msg"><span id="text"></span><span class="cursor" aria-hidden="true"></span></p>
+  <p class="resume">
+    Here's the resume (not the best representation of me tho)
+    <a href="https://drive.google.com/file/d/1Gr9nRYBfZRB9uCFsKbCh44zWSpHY4uaR/view?usp=drive_link" target="_blank" rel="noopener">Resume</a>
+  </p>
 </main>
 
 <script>
